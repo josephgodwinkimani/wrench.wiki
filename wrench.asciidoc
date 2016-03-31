@@ -8,3 +8,5 @@ Others: http://jgodwin13.github.io/blogsite/wrench
 
 wrench it! https://sourceforge.net/projects/wrench/files/latest/download)
 
+QUICK START VIDEO: https://youtu.be/9lcRb_51vvY
+
