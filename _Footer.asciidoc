@@ -5,3 +5,5 @@
 > [[USAGE]](https://bitbucket.org/gochojr/wrench/wiki/Usage)
 > 
 > [[CONTRIBUTIONS]](https://bitbucket.org/gochojr/wrench/wiki/Contributions)
+>
+> [[QUICK START VIDEO]](https://youtu.be/9lcRb_51vvY)
