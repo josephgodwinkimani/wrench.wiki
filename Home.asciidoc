@@ -1,11 +1,6 @@
 # wrench
 
-Welcome to the wrench wiki!
-
-
-Table of Contents
------------------
-. wrench: https://bitbucket.org/josephgodwinkimani/wrench/wiki/Home
+Go to the wrench wiki https://bitbucket.org/josephgodwinkimani/wrench/wiki/Home[here]
 
 
 
