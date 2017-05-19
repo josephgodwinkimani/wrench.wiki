@@ -1,5 +1,3 @@
-# Official wiki
-
 Go to the wrench wiki https://bitbucket.org/josephgodwinkimani/wrench/wiki/Home[here]
 
 
