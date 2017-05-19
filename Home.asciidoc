@@ -5,7 +5,7 @@ Welcome to the wrench wiki!
 
 Table of Contents
 -----------------
-. wrench: https://github.com/jgodwin13/wrench/wiki/wrench
+. wrench: https://bitbucket.org/josephgodwinkimani/wrench/wiki/Home
 
 
 
