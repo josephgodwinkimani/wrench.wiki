@@ -1,9 +1,9 @@
-> [[EXAMPLES]](https://bitbucket.org/gochojr/wrench/wiki/Examples)
+> [[EXAMPLES]](https://bitbucket.org/josephgodwinkimani/wrench/wiki/Examples)
 > 
-> [[CHEATSHEET]](https://bitbucket.org/gochojr/wrench/wiki/CheatSheet)
+> [[CHEATSHEET]](https://bitbucket.org/josephgodwinkimani/wrench/wiki/CheatSheet)
 > 
-> [[USAGE]](https://bitbucket.org/gochojr/wrench/wiki/Usage)
+> [[USAGE]](https://bitbucket.org/josephgodwinkimani/wrench/wiki/Usage)
 > 
-> [[CONTRIBUTIONS]](https://bitbucket.org/gochojr/wrench/wiki/Contributions)
+> [[CONTRIBUTIONS]](https://bitbucket.org/josephgodwinkimani/wrench/wiki/Contributions)
 >
 > [[QUICK START VIDEO]](https://youtu.be/9lcRb_51vvY)
