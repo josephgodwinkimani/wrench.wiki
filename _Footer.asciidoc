@@ -1,9 +1,0 @@
-> [[EXAMPLES]](https://bitbucket.org/josephgodwinkimani/wrench/wiki/Examples)
-> 
-> [[CHEATSHEET]](https://bitbucket.org/josephgodwinkimani/wrench/wiki/CheatSheet)
-> 
-> [[USAGE]](https://bitbucket.org/josephgodwinkimani/wrench/wiki/Usage)
-> 
-> [[CONTRIBUTIONS]](https://bitbucket.org/josephgodwinkimani/wrench/wiki/Contributions)
->
-> [[QUICK START VIDEO]](https://youtu.be/9lcRb_51vvY)
